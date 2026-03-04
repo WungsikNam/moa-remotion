@@ -1,0 +1,1 @@
+<g id="freepik--Floor--inject-44"><ellipse id="freepik--floor--inject-44" cx="250.05" cy="342.43" rx="236.13" ry="130.32" style={{fill:"#f5f5f5"}}></ellipse></g>
